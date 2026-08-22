@@ -33,10 +33,12 @@ function LoginPage({ onLogin, isSubmitting }) {
       <AuthBrandPanel ctaLabel="Create free account" ctaTo="/signup" />
       <div className="auth-form-side">
       <section className="auth-card">
-        <div className="auth-logo-circle">
-          <img src="/jotter-logo.png" alt="" />
+        <div className="auth-heading">
+          <div className="auth-logo-circle">
+            <img src="/jotter-logo.png" alt="" />
+          </div>
+          <h1>Welcome back</h1>
         </div>
-        <h1>Welcome back</h1>
         <p>Your ideas are waiting for you.</p>
 
         <form onSubmit={handleSubmit} className="auth-form">

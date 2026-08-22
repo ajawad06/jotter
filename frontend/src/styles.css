@@ -17,6 +17,7 @@ body {
 .auth-container {
   display: flex;
   min-height: 100vh;
+  font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
   background: linear-gradient(
     90deg,
     #f3e5d3 0%,
@@ -68,11 +69,12 @@ body {
 }
 
 .auth-brand-headline {
-  font-size: 3.5rem;
-  line-height: 1.05;
+  font-family: "Bricolage Grotesque", "Segoe UI", sans-serif;
+  font-size: 3.6rem;
+  line-height: 1.02;
   margin: 0 0 1.25rem;
   font-weight: 800;
-  letter-spacing: -1.5px;
+  letter-spacing: -2px;
   color: #2b2620;
 }
 
@@ -133,14 +135,13 @@ body {
   width: 100%;
   max-width: 400px;
   padding: 2.25rem 2.5rem;
-  background: rgba(255, 255, 255, 0.95);
-  backdrop-filter: blur(10px);
-  border-radius: 20px;
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+  background: #fffdf9;
+  border-radius: 28px;
+  box-shadow: 0 24px 60px rgba(180, 120, 50, 0.16);
   text-align: center;
   position: relative;
   z-index: 1;
-  border: 1px solid rgba(255, 255, 255, 0.3);
+  border: 1px solid rgba(239, 125, 24, 0.12);
 }
 
 .dark-mode .auth-card {
@@ -150,34 +151,48 @@ body {
   border: 1px solid rgba(255, 255, 255, 0.05);
 }
 
+.auth-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
 .auth-logo-circle {
-  width: 60px;
-  height: 60px;
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
   background: white;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: 0 auto 1.25rem;
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 6px 14px rgba(180, 120, 50, 0.18);
 }
 
 .auth-logo-circle img {
-  width: 42px;
-  height: 42px;
+  width: 30px;
+  height: 30px;
 }
 
 .auth-card h1 {
-  margin: 0 0 0.5rem 0;
-  font-size: 1.75rem;
-  font-weight: 600;
-  letter-spacing: -0.5px;
+  margin: 0;
+  font-family: "Bricolage Grotesque", "Segoe UI", sans-serif;
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: -0.8px;
+  color: #2b2620;
+}
+
+.dark-mode .auth-card h1 {
+  color: #f1f3f4;
 }
 
 .auth-card p {
-  color: #5f6368;
+  color: #8a7f72;
   margin-bottom: 1.75rem;
-  font-size: 0.9rem;
+  font-size: 0.92rem;
 }
 
 /* Profile Page Styles */
@@ -755,9 +770,10 @@ body {
 }
 
 .auth-field label {
-  font-size: 0.8rem;
-  font-weight: 500;
-  color: #3c4043;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  color: #6b6055;
 }
 
 .dark-mode .auth-field label {
@@ -767,12 +783,18 @@ body {
 .auth-form input {
   width: 100%;
   box-sizing: border-box;
-  border: 2px solid #edeff2;
-  border-radius: 10px;
-  padding: 0.75rem 1rem;
+  border: 2px solid #f0e6d8;
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+  font-family: inherit;
   font-size: 0.95rem;
+  color: #2b2620;
   transition: all 0.3s ease;
-  background: #fcfdfe;
+  background: #fdfaf5;
+}
+
+.auth-form input::placeholder {
+  color: #b3a897;
 }
 
 .dark-mode .auth-form input {
@@ -784,28 +806,33 @@ body {
 .auth-form input:focus {
   outline: none;
   border-color: #ef7d18;
-  background: #ffffff;
+  background: #fffdfa;
   box-shadow: 0 0 0 4px rgba(239, 125, 24, 0.12);
 }
 
 .auth-submit-btn {
-  margin-top: 0.5rem;
-  padding: 0.85rem;
+  margin-top: 0.75rem;
+  padding: 0.9rem;
   background: #ef7d18;
   color: white;
   border: none;
-  border-radius: 10px;
+  border-radius: 999px;
+  font-family: inherit;
   font-size: 1rem;
-  font-weight: 600;
+  font-weight: 700;
+  letter-spacing: 0.2px;
   cursor: pointer;
-  transition: all 0.25s ease;
-  box-shadow: 0 4px 14px rgba(239, 125, 24, 0.28);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    filter 0.2s ease;
+  box-shadow: 0 6px 16px rgba(239, 125, 24, 0.3);
 }
 
 .auth-submit-btn:hover {
-  filter: brightness(1.05);
+  filter: brightness(1.03);
   transform: translateY(-2px);
-  box-shadow: 0 8px 22px rgba(239, 125, 24, 0.38);
+  box-shadow: 0 10px 22px rgba(239, 125, 24, 0.42);
 }
 
 .auth-submit-btn:active {

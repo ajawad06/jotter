@@ -27,10 +27,12 @@ function VerifyEmailPage() {
   return (
     <div className="auth-container">
       <section className="auth-card">
-        <div className="auth-logo-circle">
-          <img src="/jotter-logo.png" alt="" />
+        <div className="auth-heading">
+          <div className="auth-logo-circle">
+            <img src="/jotter-logo.png" alt="" />
+          </div>
+          <h1>Email verification</h1>
         </div>
-        <h1>Email verification</h1>
 
         {status === "verifying" && <p>Verifying your email...</p>}
         {status === "success" && <p>Your email has been verified. You can now sign in.</p>}

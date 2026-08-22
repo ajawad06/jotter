@@ -34,10 +34,12 @@ function SignupPage({ onSignup, isSubmitting }) {
       <AuthBrandPanel ctaLabel="I already have an account" ctaTo="/login" />
       <div className="auth-form-side">
       <section className="auth-card">
-        <div className="auth-logo-circle">
-          <img src="/jotter-logo.png" alt="" />
+        <div className="auth-heading">
+          <div className="auth-logo-circle">
+            <img src="/jotter-logo.png" alt="" />
+          </div>
+          <h1>Join Jotter</h1>
         </div>
-        <h1>Join Jotter</h1>
         <p>Capture everything that matters.</p>
 
         <form onSubmit={handleSubmit} className="auth-form">
